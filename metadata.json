@@ -1,0 +1,6 @@
+{
+  "name": "仙涌小学 · 四年级上册英语学习机",
+  "description": "PEP新版四年级上册英语跨平台离线学习机，支持课本点读、口语评测、AI发音纠错、单词九大训练、专项题库、学习报告与多端云同步。",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

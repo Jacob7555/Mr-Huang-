@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="120" fill="#C93E5B"/>
+  <circle cx="150" cy="148" r="54" fill="#FFF7F2"/>
+  <circle cx="362" cy="148" r="54" fill="#FFF7F2"/>
+  <circle cx="150" cy="148" r="28" fill="#F8B4C4"/>
+  <circle cx="362" cy="148" r="28" fill="#F8B4C4"/>
+  <circle cx="256" cy="264" r="144" fill="#FFF7F2"/>
+  <circle cx="204" cy="248" r="17" fill="#3B2823"/>
+  <circle cx="308" cy="248" r="17" fill="#3B2823"/>
+  <circle cx="198" cy="242" r="5" fill="#FFFFFF"/>
+  <circle cx="302" cy="242" r="5" fill="#FFFFFF"/>
+  <ellipse cx="166" cy="284" rx="22" ry="13" fill="#F9B8C6"/>
+  <ellipse cx="346" cy="284" rx="22" ry="13" fill="#F9B8C6"/>
+  <ellipse cx="256" cy="276" rx="16" ry="11" fill="#3B2823"/>
+  <path d="M236 298 Q256 318 276 298" fill="none" stroke="#3B2823" stroke-width="10" stroke-linecap="round"/>
+  <rect x="172" y="348" width="168" height="48" rx="24" fill="#0F8B6D"/>
+  <text x="256" y="381" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="800" fill="#FFFFFF">ABC 4A</text>
+</svg>
