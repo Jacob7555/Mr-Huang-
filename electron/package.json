@@ -2,6 +2,7 @@
   "name": "xianchong-english-4a-desktop",
   "version": "2.0.0",
   "description": "仙涌小学四年级上册英语学习机（3D 禅顺自驾大富翁版 · 离线桌面端）",
+  "author": "Xianchong Primary School",
   "main": "main.cjs",
   "scripts": {
     "start": "electron .",
@@ -34,14 +35,17 @@
       "target": [
         {"target": "nsis", "arch": ["x64"]},
         {"target": "portable", "arch": ["x64"]}
-      ],
-      "artifactName": "Xianchong-English-4A-${version}-${arch}-${target}.${ext}"
+      ]
     },
     "nsis": {
+      "artifactName": "Xianchong-English-4A-Setup-${version}-${arch}.${ext}",
       "oneClick": false,
       "allowToChangeInstallationDirectory": true,
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true
+    },
+    "portable": {
+      "artifactName": "Xianchong-English-4A-Portable-${version}-${arch}.${ext}"
     }
   }
 }
