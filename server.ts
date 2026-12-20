@@ -406,7 +406,7 @@ ${iconXml}      <key>IgnoreManifestScope</key>
     try {
       const origin = resolvePublicOrigin(req);
       const rootDir = path.resolve(process.cwd());
-      const capConfig = fs.readFileSync(path.resolve(rootDir, 'capacitor.config.ts'));
+      const capConfig = fs.readFileSync(path.resolve(rootDir, 'capacitor.config.json'));
       const workflowYml = fs.readFileSync(
         path.resolve(rootDir, '.github', 'workflows', 'build-apk-exe.yml'),
       );
@@ -420,9 +420,9 @@ ${iconXml}      <key>IgnoreManifestScope</key>
         'echo 需在完整源码根目录运行，且本地已安装 Node.js 20+、JDK 21 与 Android SDK。',
         'echo 如不想装 Android SDK，请直接使用 .github/workflows/build-apk-exe.yml 在 GitHub 云端免费自动生成 APK！',
         'pause',
-        'call npm install',
+        'call npm install --legacy-peer-deps',
         'call npm run build',
-        'call npm install --no-save @capacitor/core @capacitor/cli @capacitor/android',
+        'call npm install --no-save --legacy-peer-deps @capacitor/core@^7.0.0 @capacitor/cli@^7.0.0 @capacitor/android@^7.0.0',
         'call npx cap add android',
         'call npx cap sync android',
         'cd android',
@@ -435,9 +435,9 @@ ${iconXml}      <key>IgnoreManifestScope</key>
       const buildApkSh = [
         '#!/usr/bin/env bash',
         'set -euo pipefail',
-        'npm install',
+        'npm install --legacy-peer-deps',
         'npm run build',
-        'npm install --no-save @capacitor/core @capacitor/cli @capacitor/android',
+        'npm install --no-save --legacy-peer-deps @capacitor/core@^7.0.0 @capacitor/cli@^7.0.0 @capacitor/android@^7.0.0',
         'npx cap add android || true',
         'npx cap sync android',
         'cd android && chmod +x gradlew && ./gradlew assembleDebug',
@@ -465,7 +465,7 @@ ${iconXml}      <key>IgnoreManifestScope</key>
       ].join('\r\n');
 
       const entries: ZipEntryInput[] = [
-        {name: 'xianchong-android-kit/capacitor.config.ts', data: capConfig},
+        {name: 'xianchong-android-kit/capacitor.config.json', data: capConfig},
         {name: 'xianchong-android-kit/一键打包Android_APK.bat', data: Buffer.from(buildApkBat, 'utf8')},
         {name: 'xianchong-android-kit/build-apk.sh', data: Buffer.from(buildApkSh, 'utf8')},
         {name: 'xianchong-android-kit/.github/workflows/build-apk-exe.yml', data: workflowYml},
